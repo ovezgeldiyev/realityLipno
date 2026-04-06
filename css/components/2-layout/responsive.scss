@@ -1,0 +1,425 @@
+// 1650px
+@include xxxxxlg-xxxxxxlg {
+  h1 {
+    font-size: 90px;
+  }
+}
+// 1450px
+@include xxxxlg-xxxxxlg {
+  h1 {
+    font-size: 80px;
+  }
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  h1 {
+    font-size: 75px;
+  }
+  @include nav-xxxlg-xxxxlg;
+  @include hero-xxxlg-xxxxlg;
+  @include about-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  h1 {
+    font-size: 70px;
+    &.sm {
+      font-size: 60px;
+    }
+    &.ex {
+      font-size: 50px;
+    }
+  }
+  h2 {
+    font-size: 50px;
+  }
+  h3 {
+    font-size: 40px;
+    &.sm {
+      font-size: 28px;
+    }
+  }
+  .title-4 {
+    font-size: 30px;
+  }
+  .title-5 {
+    font-size: 28px;
+  }
+  .search {
+    &__row {
+      width: 75%;
+    }
+    &__button {
+      width: 25%;
+      letter-spacing: 0.08em;
+    }
+    &Item {
+      &.active {
+        .searchItem {
+          &__body {
+            padding: 30px 24px;
+          }
+        }
+      }
+      &__head {
+        padding: 32px 24px;
+      }
+      &__body {
+        padding: 0 24px;
+        &.active {
+          padding: 30px 24px;
+        }
+      }
+    }
+  }
+  // @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 65px;
+    &.sm {
+      font-size: 50px;
+    }
+    &.ex {
+      font-size: 45px;
+    }
+  }
+  h2 {
+    font-size: 45px;
+  }
+  h3 {
+    font-size: 35px;
+    &.sm {
+      font-size: 24px;
+    }
+  }
+  .title-4 {
+    font-size: 25px;
+  }
+  .title-5 {
+    font-size: 24px;
+    &.sm {
+      font-size: 18px;
+    }
+  }
+  p {
+    &.big {
+      font-size: 20px;
+    }
+    &.sm {
+      font-size: 15px;
+    }
+  }
+  body {
+    font-size: 18px;
+    line-height: 140%;
+  }
+  .button {
+    &.uniq {
+      padding: 12px 24px;
+      font-size: 15px;
+    }
+  }
+  .overlay {
+    top: 100px;
+    height: calc(100% - 100px);
+  }
+  .main {
+    padding-top: 100px;
+  }
+  .title {
+    margin-bottom: 25px;
+    h1,
+    h2,
+    h3 {
+      margin-bottom: 25px;
+    }
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include about-xlg-xxlg;
+  @include info-xlg-xxlg;
+  @include category-xlg-xxlg;
+  @include products-xlg-xxlg;
+  @include article-xlg-xxlg;
+  @include contact-xlg-xxlg;
+  @include footer-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    font-size: 55px;
+    &.sm {
+      font-size: 45px;
+    }
+    &.ex {
+      font-size: 40px;
+    }
+  }
+  h2 {
+    font-size: 40px;
+  }
+  .main {
+    padding-top: 95.53px;
+  }
+  .overlay {
+    display: none;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+  @include about-lg-xlg;
+  @include footer-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h1 {
+    font-size: 45px;
+    &.sm {
+      font-size: 40px;
+    }
+    &.ex {
+      font-size: 35px;
+    }
+  }
+  h2 {
+    font-size: 35px;
+  }
+  h3 {
+    font-size: 30px;
+    &.sm {
+      font-size: 20px;
+    }
+  }
+  .title-4 {
+    font-size: 22px;
+  }
+  .title-5 {
+    font-size: 20px;
+  }
+  p {
+    &.big {
+      font-size: 18px;
+    }
+    &.sm {
+      font-size: 14px;
+    }
+  }
+  body {
+    font-size: 16px;
+  }
+  .search {
+    flex-direction: column;
+    &__row {
+      width: 100%;
+    }
+    &__button {
+      width: 100%;
+      padding: 40px;
+    }
+  }
+  .title {
+    margin-bottom: 22px;
+    h1,
+    h2,
+    h3 {
+      margin-bottom: 20px;
+    }
+    .title-6 {
+      margin-bottom: 12px;
+    }
+  }
+  .input {
+    input,
+    textarea {
+      padding: 24px;
+    }
+  }
+  @include hero-md-lg;
+  @include gallery-md-lg;
+  @include info-md-lg;
+  @include about-md-lg;
+  @include banner-md-lg;
+  @include category-md-lg;
+  @include products-md-lg;
+  @include article-md-lg;
+  @include listing-md-lg;
+  @include contact-md-lg;
+  @include footer-md-lg;
+}
+// 750px
+@include sm-md {
+  h1 {
+    font-size: 40px;
+    &.sm {
+      font-size: 35px;
+    }
+  }
+  .search {
+    &__row {
+      flex-direction: column;
+    }
+    &__button {
+      padding: 30px;
+    }
+    &Item {
+      width: 100%;
+      border: unset;
+      border-bottom: 1px solid #ededed;
+      &.active {
+        .searchItem {
+          &__body {
+            padding: 24px;
+          }
+        }
+      }
+      &__head {
+        padding: 24px;
+      }
+      &__body {
+        padding: 0 24px;
+        z-index: 3;
+        &.active {
+          padding: 24px;
+        }
+        li {
+          font-size: 16px;
+          margin-bottom: 16px;
+          width: 100%;
+          &::before {
+            display: none;
+          }
+        }
+      }
+      .title-5 {
+        max-width: unset;
+      }
+    }
+  }
+  @include gallery-sm-md;
+  @include category-sm-md;
+  @include products-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  h1 {
+    font-size: 35px;
+    &.sm {
+      font-size: 30px;
+    }
+    &.ex {
+      font-size: 30px;
+    }
+  }
+  h2 {
+    font-size: 30px;
+  }
+  h3 {
+    font-size: 25px;
+    &.sm {
+      font-size: 18px;
+    }
+  }
+  .title-4 {
+    font-size: 20px;
+  }
+  .title-5 {
+    font-size: 18px;
+  }
+  @include gallery-sm-md-extra;
+  @include footer-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 30px;
+    &.sm {
+      font-size: 30px;
+    }
+    &.ex {
+      font-size: 28px;
+    }
+  }
+  h2 {
+    font-size: 28px;
+  }
+  h3 {
+    font-size: 24px;
+  }
+  .title-6 {
+    font-size: 14px;
+    letter-spacing: 0.06em;
+  }
+  p {
+    &.big {
+      font-size: 16px;
+    }
+  }
+  body {
+    font-size: 14px;
+  }
+  .main {
+    padding-top: 71.64px;
+  }
+  .title {
+    margin-bottom: 18px;
+    h1,
+    h2,
+    h3 {
+      margin-bottom: 16px;
+    }
+    .title-6 {
+      margin-bottom: 10px;
+    }
+  }
+  .input {
+    input,
+    textarea {
+      padding: 20px;
+      font-size: 15px;
+    }
+  }
+  .button {
+    &.primary {
+      font-size: 15px;
+      padding: 24px;
+      span {
+        width: 12px;
+        height: 12px;
+        margin-left: 16px;
+      }
+    }
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include gallery-xsm-sm;
+  @include about-xsm-sm;
+  @include info-xsm-sm;
+  @include banner-xsm-sm;
+  @include category-xsm-sm;
+  @include products-xsm-sm;
+  @include article-xsm-sm;
+  @include listing-xsm-sm;
+  @include contact-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  @include footer-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}

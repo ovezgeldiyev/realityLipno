@@ -1,0 +1,264 @@
+.footer {
+  background: $main2;
+  color: $white;
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    padding: 100px 0;
+    align-items: flex-start;
+    &-logo {
+      width: 240px;
+      display: flex;
+      img {
+        width: 100%;
+      }
+    }
+    &-row {
+      display: flex;
+      justify-content: space-between;
+      width: calc(100% - 300px);
+      max-width: 925px;
+    }
+    &-col {
+      width: calc(33.3% - 10px);
+      max-width: 290px;
+      display: flex;
+      flex-direction: column;
+      .title-5 {
+        font-weight: 700;
+        margin-bottom: 30px;
+      }
+      a {
+        margin-bottom: 30px;
+        color: $white;
+        &:hover {
+          color: $primary;
+          opacity: 1;
+        }
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+  &Item {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 80px;
+    &:last-child {
+      margin: 0;
+    }
+    a {
+      font-weight: 700;
+    }
+  }
+}
+.copy {
+  background: $white;
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    padding: 26px 0;
+    color: #363636;
+    p {
+      font-weight: 300;
+      line-height: 100%;
+      letter-spacing: 0.02em;
+    }
+    &-links {
+      display: flex;
+      align-items: center;
+      a {
+        font-size: 17px;
+        line-height: 100%;
+        font-weight: 300;
+        letter-spacing: 0.02em;
+        text-decoration: underline;
+        color: #140d45;
+        &:hover {
+          color: $primary;
+          opacity: 1;
+        }
+      }
+      hr {
+        margin: 0 10px;
+        width: 1px;
+        height: 18px;
+        background: #363636;
+      }
+    }
+  }
+}
+// 1180px
+@mixin footer-xlg-xxlg {
+  .footer {
+    &__inner {
+      padding: 70px 0;
+      &-logo {
+        width: 180px;
+      }
+      &-row {
+        width: calc(100% - 230px);
+        max-width: 800px;
+      }
+      &-col {
+        .title-5 {
+          margin-bottom: 20px;
+        }
+        a {
+          margin-bottom: 20px;
+        }
+      }
+    }
+    &Item {
+      margin-bottom: 50px;
+    }
+  }
+  .copy {
+    &__inner {
+      padding: 22px 0;
+      &-links {
+        a {
+          font-size: 15px;
+        }
+      }
+    }
+  }
+}
+// 1024px
+@mixin footer-lg-xlg {
+  .footer {
+    &__inner {
+      &-logo {
+        width: 160px;
+      }
+      &-row {
+        width: calc(100% - 220px);
+      }
+    }
+  }
+}
+// 930px
+@mixin footer-md-lg {
+  .footer {
+    &__inner {
+      padding: 50px 0;
+      flex-direction: column;
+      &-logo {
+        width: 220px;
+        margin-bottom: 40px;
+      }
+      &-row {
+        width: 100%;
+      }
+      &-col {
+        .title-5 {
+          margin-bottom: 16px;
+          &.sm {
+            font-size: 16px;
+          }
+        }
+        a {
+          margin-bottom: 14px;
+        }
+      }
+    }
+    &Item {
+      margin-bottom: 40px;
+    }
+  }
+  .copy {
+    &__inner {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 18px 0;
+      &-links {
+        margin-bottom: 15px;
+        a {
+          font-size: 14px;
+        }
+        hr {
+          height: 14px;
+        }
+      }
+      p {
+        width: 100%;
+        order: 2;
+      }
+    }
+  }
+}
+// 650px
+@mixin footer-sm-md-extra {
+  .footer {
+    &__inner {
+      padding: 40px 0;
+      &-logo {
+        width: 170px;
+      }
+      &-row {
+        flex-wrap: wrap;
+      }
+      &-col {
+        width: calc(50% - 10px);
+        &:last-child {
+          width: 100%;
+          max-width: unset;
+          flex-direction: row;
+          justify-content: space-between;
+          margin-top: 40px;
+        }
+        a {
+          font-size: 16px;
+        }
+      }
+    }
+    &Item {
+      width: calc(50% - 10px);
+      margin: 0;
+      &:last-child {
+        order: -1;
+      }
+    }
+  }
+}
+// 440px
+@mixin footer-xxsm-xsm {
+  .footer {
+    &__inner {
+      &-col {
+        width: 100%;
+        margin-bottom: 30px;
+        &:last-child {
+          margin: 0;
+          flex-direction: column;
+        }
+      }
+    }
+    &Item {
+      width: 100%;
+      margin-bottom: 30px;
+      &:last-child {
+        order: 2;
+      }
+    }
+  }
+  .copy {
+    &__inner {
+      &-links {
+        a {
+          font-size: 13px;
+        }
+        hr {
+          margin: 0 8px;
+        }
+      }
+      p {
+        &.sm {
+          font-size: 13px;
+        }
+      }
+    }
+  }
+}

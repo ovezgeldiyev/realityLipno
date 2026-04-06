@@ -1,0 +1,168 @@
+.article {
+  padding: 100px 0;
+  &__inner {
+    &-title {
+      text-align: center;
+      margin-bottom: 35px;
+      h1 {
+        margin-bottom: 24px;
+        color: $main;
+      }
+      p {
+        color: $gray;
+        font-weight: 300;
+      }
+    }
+    &-image {
+      margin-bottom: 55px;
+      width: 100%;
+      padding-bottom: 56.29%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+      }
+    }
+    &-content {
+      width: 100%;
+      max-width: 790px;
+      margin: 0 auto;
+      font-weight: 300;
+      color: $gray;
+      h2,
+      h3,
+      .title-4 {
+        font-weight: 700;
+        margin-bottom: 22px;
+        color: $main;
+        &:last-child {
+          margin: 0;
+        }
+      }
+      ul,
+      ol {
+        margin-bottom: 30px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+      p {
+        margin-bottom: 30px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+      a {
+        color: $primary;
+        text-decoration: underline;
+        &:hover {
+          color: $main;
+        }
+      }
+      ul,
+      ol {
+        padding-left: 50px;
+        li {
+          line-height: 100%;
+          margin-bottom: 15px;
+          &:last-child {
+            margin: 0;
+          }
+          &::marker {
+            font-weight: 500;
+            color: $primary;
+          }
+        }
+      }
+      ol {
+        li {
+          padding-left: 10px;
+        }
+      }
+    }
+  }
+}
+// 1180px
+@mixin article-xlg-xxlg {
+  .article {
+    padding: 70px 0;
+  }
+}
+// 930px
+@mixin article-md-lg {
+  .article {
+    padding: 50px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 24px;
+      }
+      &-image {
+        margin-bottom: 40px;
+      }
+      &-content {
+        h2,
+        h3,
+        .title-4 {
+          margin-bottom: 16px;
+        }
+        ul,
+        ol {
+          padding-left: 40px;
+          li {
+            margin-bottom: 10px;
+          }
+        }
+        p {
+          margin-bottom: 22px;
+        }
+      }
+      h1 {
+        margin-bottom: 16px;
+      }
+    }
+  }
+}
+// 540px
+@mixin article-xsm-sm {
+  .article {
+    padding: 35px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 20px;
+      }
+      &-image {
+        margin-bottom: 30px;
+      }
+      &-content {
+        h2,
+        h3,
+        .title-4 {
+          margin-bottom: 12px;
+        }
+        ul,
+        ol {
+          padding-left: 30px;
+          margin-bottom: 22px;
+          li {
+            margin-bottom: 8px;
+          }
+        }
+        ol {
+          li {
+            padding-left: 6px;
+          }
+        }
+        p {
+          margin-bottom: 18px;
+        }
+      }
+      h1 {
+        margin-bottom: 14px;
+      }
+    }
+  }
+}

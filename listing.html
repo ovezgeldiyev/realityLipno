@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Listing</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header light" id="header">
+      <div class="auto__container">
+        <div class="header__inner">
+          <a href="#" class="header__inner-logo">
+            <img class="light" src="./images/logo.png" alt="" />
+            <img class="dark" src="./images/logo-dark.png" alt="" />
+          </a>
+          <nav class="nav" id="menu">
+            <div class="nav__inner">
+              <ul class="nav__inner-links">
+                <li>
+                  <button
+                    type="button"
+                    class="nav__inner-link dropBtn"
+                    data-drop="#drop-1"
+                  >
+                  Reality
+                  </button>
+                  <div class="drop dropEvent" id="drop-1">
+                    <div class="auto__container">
+                      <div class="drop__inner">
+                        <div class="drop__inner-row">
+                          <div class="drop__inner-col">
+                            <a href="#"> Domy </a>
+                            <a href="#"> Byty a apartmány </a>
+                          </div>
+                          <div class="drop__inner-col">
+                            <a href="#"> Pozemky </a>
+                            <a href="#"> Pronájmy </a>
+                          </div>
+                          <div class="drop__inner-col">
+                            <a href="#"> Komerční </a>
+                            <a href="#"> Chaty a chalupy </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    class="nav__inner-link dropBtn"
+                    data-drop="#drop-2"
+                  >
+                    lokality
+                  </button>
+                  <div class="drop dropEvent" id="drop-2">
+                    <div class="auto__container">
+                      <div class="drop__inner">
+                        <div class="drop__inner-row">
+                          <div class="drop__inner-col">
+                            <a href="#"> Domy </a>
+                            <a href="#"> Byty a apartmány </a>
+                          </div>
+                          <div class="drop__inner-col">
+                            <a href="#"> Pozemky </a>
+                            <a href="#"> Pronájmy </a>
+                          </div>
+                          <div class="drop__inner-col">
+                            <a href="#"> Komerční </a>
+                            <a href="#"> Chaty a chalupy </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <a href="#" class="nav__inner-link"> o lipně </a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+          <div class="burger" id="menuBtn">
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- header end
+    =========================================== -->
+    <div class="overlay" id="overlay"></div>
+    <main class="main">
+      <!-- listing start
+    =========================================== -->
+      <section class="listing">
+        <div class="auto__container">
+          <div class="listing__inner">
+            <div class="search" id="searchSec">
+              <div class="search__row">
+                <div class="searchItem">
+                  <div class="searchItem__head">
+                    <div class="title-6">Kde hledat?</div>
+                    <div class="title-5 sm">
+                      <b class="searchItem__selected">Lipno nad Vltavou</b>
+                    </div>
+                    <input type="hidden" value="" />
+                  </div>
+                  <ul class="searchItem__body tabEvent" id="tab-1">
+                    <li>Celé Lipno</li>
+                    <li>Černá v Pošumaví</li>
+                    <li>Frymburk</li>
+                    <li>Horní Planá</li>
+                    <li>Lipno nad Vltavou</li>
+                    <li>Loučovice</li>
+                    <li>Nová Pec</li>
+                    <li>Přední Výtoň</li>
+                    <li>Vyšší Brod</li>
+                  </ul>
+                </div>
+                <div class="searchItem">
+                  <div class="searchItem__head">
+                    <div class="title-6">co hledat?</div>
+                    <div class="title-5 sm">
+                      <b class="searchItem__selected">Apartmány</b>
+                    </div>
+                    <input type="hidden" value="" />
+                  </div>
+                  <ul class="searchItem__body">
+                    <li>Apartmány</li>
+                    <li>Chalupa</li>
+                    <li>Sídlo</li>
+                    <li>Lorem Ipsum</li>
+                    <li>Lorem Ipsum</li>
+                    <li>Lorem Ipsum</li>
+                    <li>Lorem Ipsum</li>
+                    <li>Lorem Ipsum</li>
+                  </ul>
+                </div>
+                <div class="searchItem">
+                  <div class="searchItem__head">
+                    <div class="title-6">za kolik?</div>
+                    <div class="title-5 sm">
+                      <b class="searchItem__selected">do 5 000 000 Kč</b>
+                    </div>
+                    <input type="hidden" value="" />
+                  </div>
+                  <ul class="searchItem__body">
+                    <li>do 1 000 000 Kč</li>
+                    <li>do 2 000 000 Kč</li>
+                    <li>do 3 000 000 Kč</li>
+                    <li>do 4 000 000 Kč</li>
+                    <li>do 5 000 000 Kč</li>
+                    <li>do 6 000 000 Kč</li>
+                    <li>do 7 000 000 Kč</li>
+                  </ul>
+                </div>
+              </div>
+              <button type="button" class="search__button">
+                hledat nemovitosti
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- listing end
+    =========================================== -->
+      <!-- products start
+    =========================================== -->
+      <section class="products sm">
+        <div class="auto__container">
+          <div class="products__inner">
+            <div class="products__inner-top">
+              <h1 class="ex">
+                Apartmány na prdej Lipno nad Vltavou
+              </h1>
+              <p>Nalezeno <b>156 nemovitostí.</b></p>
+            </div>
+            <div class="products__inner-row">
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/1.png" alt="" />
+                  <div class="productsCard__tag">byt</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">Lipno nad Vltavou</div>
+                  <div class="title-5">Moderní apartmán 1+kk s terasou a výhledem na vodu</div>
+                  <p>41 m² • 1 + kk • pronájem</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">9 000 000 Kč</div>
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/2.png" alt="" />
+                  <div class="productsCard__tag">NOVINKA</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">FRYMBURK</div>
+                  <div class="title-5">Pozemek 516 m2 s výhledem</div>
+                  <p>Pozemek • 516 m²</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">14 090 000 Kč</div>
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/3.png" alt="" />
+                  <div class="productsCard__tag">chata</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">Horní Planá</div>
+                  <div class="title-5">Prodej vily 418 m2, na pozemku 1212 m2, Horní Planá</div>
+                  <p>41 m² • 1 + kk • pronájem</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">9 000 000 Kč <span>měsíčně</span></div>
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/4.png" alt="" />
+                  <div class="productsCard__tag">byt</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">Lipno nad Vltavou</div>
+                  <div class="title-5">Moderní apartmán 1+kk s terasou a výhledem na vodu</div>
+                  <p>41 m² • 1 + kk • pronájem</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">9 000 Kč <span>měsíčně</span></div>
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/5.png" alt="" />
+                  <div class="productsCard__tag">byt</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">Lipno nad Vltavou</div>
+                  <div class="title-5">Moderní apartmán 1+kk s terasou a výhledem na vodu</div>
+                  <p>41 m² • 1 + kk • pronájem</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">9 000 Kč <span>měsíčně</span></div>
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/6.png" alt="" />
+                  <div class="productsCard__tag">chata</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">Horní Planá</div>
+                  <div class="title-5">Prodej vily 418 m2, na pozemku 1212 m2, Horní Planá</div>
+                  <p>41 m² • 1 + kk • pronájem</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">9 000 000 Kč <span>měsíčně</span></div>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- products end
+=========================================== -->
+      <!-- banner start
+    =========================================== -->
+      <section class="banner">
+        <div class="auto__container">
+          <div class="banner__inner">
+            <div class="bannerItem">
+              <div class="bannerItem__image">
+                <img src="./images/banner.png" alt="" />
+              </div>
+              <div class="bannerItem__text">- reklama -</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- banner end
+  =========================================== -->
+      <!-- products start
+    =========================================== -->
+      <section class="products sm">
+        <div class="auto__container">
+          <div class="products__inner">
+            <div class="products__inner-row">
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/1.png" alt="" />
+                  <div class="productsCard__tag">byt</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">Lipno nad Vltavou</div>
+                  <div class="title-5">Moderní apartmán 1+kk s terasou a výhledem na vodu</div>
+                  <p>41 m² • 1 + kk • pronájem</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">9 000 000 Kč</div>
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/2.png" alt="" />
+                  <div class="productsCard__tag">NOVINKA</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">FRYMBURK</div>
+                  <div class="title-5">Pozemek 516 m2 s výhledem</div>
+                  <p>Pozemek • 516 m²</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">14 090 000 Kč</div>
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/3.png" alt="" />
+                  <div class="productsCard__tag">chata</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">Horní Planá</div>
+                  <div class="title-5">Prodej vily 418 m2, na pozemku 1212 m2, Horní Planá</div>
+                  <p>41 m² • 1 + kk • pronájem</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">9 000 000 Kč <span>měsíčně</span></div>
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/4.png" alt="" />
+                  <div class="productsCard__tag">byt</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">Lipno nad Vltavou</div>
+                  <div class="title-5">Moderní apartmán 1+kk s terasou a výhledem na vodu</div>
+                  <p>41 m² • 1 + kk • pronájem</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">9 000 Kč <span>měsíčně</span></div>
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/5.png" alt="" />
+                  <div class="productsCard__tag">byt</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">Lipno nad Vltavou</div>
+                  <div class="title-5">Moderní apartmán 1+kk s terasou a výhledem na vodu</div>
+                  <p>41 m² • 1 + kk • pronájem</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">9 000 Kč <span>měsíčně</span></div>
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="productsCard">
+                <div class="productsCard__image">
+                  <img src="./images/products/6.png" alt="" />
+                  <div class="productsCard__tag">chata</div>
+                </div>
+                <div class="productsCard__content">
+                  <div class="title-6 sm">Horní Planá</div>
+                  <div class="title-5">Prodej vily 418 m2, na pozemku 1212 m2, Horní Planá</div>
+                  <p>41 m² • 1 + kk • pronájem</p>
+                  <div class="productsCard__foot">
+                    <div class="title-5">9 000 000 Kč <span>měsíčně</span></div>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- products end
+=========================================== -->
+      <!-- category start
+    =========================================== -->
+      <section class="category sm">
+        <div class="auto__container">
+          <div class="category__inner">
+            <div class="title">
+              <div class="title-6">inspirujte se</div>
+              <h2><b>Kategorie nemovitostí</b> v nabídce</h2>
+              <p>
+                Prozkoumejte možnosti ubytování v Chorvatsku, od útulných
+                apartmánů až po luxusní vily. Najděte si ideální variantu
+                ubytování podle svého vkusu a rozpočtu a užijte si
+                nezapomenutelný pobyt v Chorvatsku.
+              </p>
+            </div>
+            <div class="category__inner-row">
+              <a href="#" class="categoryItem">
+                <div class="categoryItem__content">
+                  <h3 class="sm">Byty</h3>
+                  <p class="sm">15 bytů v nabídce</p>
+                </div>
+                <div class="categoryItem__icon">
+                  <img src="./images/icons/key.svg" alt="" />
+                </div>
+              </a>
+              <a href="#" class="categoryItem">
+                <div class="categoryItem__content">
+                  <h3 class="sm">Domy</h3>
+                  <p class="sm">15 domů v nabídce</p>
+                </div>
+                <div class="categoryItem__icon">
+                  <img src="./images/icons/house.svg" alt="" />
+                </div>
+              </a>
+              <a href="#" class="categoryItem">
+                <div class="categoryItem__content">
+                  <h3 class="sm">Pozemky</h3>
+                  <p class="sm">15 pozemků v nabídce</p>
+                </div>
+                <div class="categoryItem__icon">
+                  <img src="./images/icons/land.svg" alt="" />
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- category  end
+=========================================== -->
+      <!-- gallery start
+    =========================================== -->
+      <section class="gallery">
+        <div class="auto__container">
+          <div class="gallery__inner">
+            <div class="title">
+              <div class="title-6">inspirujte se</div>
+              <h2>Oblíbené <b>lokality na Lipně</b></h2>
+              <p>
+                Prozkoumejte možnosti ubytování v Chorvatsku, od útulných
+                apartmánů až po luxusní vily. Najděte si ideální variantu
+                ubytování podle svého vkusu a rozpočtu a užijte si
+                nezapomenutelný pobyt v Chorvatsku.
+              </p>
+            </div>
+            <div class="gallery__inner-row">
+              <div class="gallery__inner-grid">
+                <a href="#" class="galleryItem land">
+                  <div class="galleryItem__image">
+                    <img src="./images/gallery/1.png" alt="" />
+                  </div>
+                  <div class="galleryItem__content">
+                    <h3 class="sm">Lipno nad Vltavou</h3>
+                    <p class="sm">5 nemovitostí</p>
+                  </div>
+                </a>
+                <a href="#" class="galleryItem">
+                  <div class="galleryItem__image">
+                    <img src="./images/gallery/2.png" alt="" />
+                  </div>
+                  <div class="galleryItem__content">
+                    <h3 class="sm">Horní Planá</h3>
+                    <p class="sm">5 nemovitostí</p>
+                  </div>
+                </a>
+                <a href="#" class="galleryItem">
+                  <div class="galleryItem__image">
+                    <img src="./images/gallery/3.png" alt="" />
+                  </div>
+                  <div class="galleryItem__content">
+                    <h3 class="sm">Přední Výtoň</h3>
+                    <p class="sm">5 nemovitostí</p>
+                  </div>
+                </a>
+              </div>
+              <div class="gallery__inner-col">
+                <a href="#" class="galleryItem port">
+                  <div class="galleryItem__image">
+                    <img src="./images/gallery/4.png" alt="" />
+                  </div>
+                  <div class="galleryItem__content">
+                    <h3 class="sm">Frymburk</h3>
+                    <p class="sm">5 nemovitostí</p>
+                  </div>
+                </a>
+              </div>
+              <div class="gallery__inner-col">
+                <a href="#" class="galleryItem">
+                  <div class="galleryItem__image">
+                    <img src="./images/gallery/5.png" alt="" />
+                  </div>
+                  <div class="galleryItem__content">
+                    <h3 class="sm">Nová Pec</h3>
+                    <p class="sm">5 nemovitostí</p>
+                  </div>
+                </a>
+              </div>
+              <div class="gallery__inner-grid">
+                <a href="#" class="galleryItem land">
+                  <div class="galleryItem__image">
+                    <img src="./images/gallery/5.png" alt="" />
+                  </div>
+                  <div class="galleryItem__content">
+                    <h3 class="sm">Černá v Pošumaví</h3>
+                    <p class="sm">5 nemovitostí</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- gallery end
+    =========================================== -->
+      <!-- banner start
+    =========================================== -->
+      <section class="banner">
+        <div class="auto__container">
+          <div class="banner__inner">
+            <div class="bannerItem">
+              <div class="bannerItem__image">
+                <img src="./images/banner.png" alt="" />
+              </div>
+              <div class="bannerItem__text">- reklama -</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- banner end
+    =========================================== -->
+      <!-- about start
+    =========================================== -->
+      <section class="about">
+        <div class="about__bg">
+          <img src="./images/about.png" alt="" />
+        </div>
+        <div class="auto__container">
+          <div class="about__inner">
+            <div class="about__inner-title">
+              <div class="title-6">prodejte nemovitost s námi</div>
+              <h2>Získejte nejlepší cenu za vaši nemovitost na Lipně</h2>
+            </div>
+            <div class="about__inner-row">
+              <div class="about__inner-text">
+                <p>
+                  Domluvte si nezávaznou konzultaci a společně navrhneme ideální
+                  strategii pro prodej Vaší nemovitosti na Lipně. Naším cílem je
+                  dosáhnout nejlepší možné ceny a Vaší maximální spokojenosti.
+                </p>
+              </div>
+              <div class="about__inner-info">
+                <a href="tel:+420 602 811 833" class="aboutItem">
+                  <div class="aboutItem__icon">
+                    <img src="./images/icons/phone.svg" alt="" />
+                  </div>
+                  <div class="aboutItem__content">
+                    Volejte na telefon <br />
+                    +420 602 811 833
+                  </div>
+                </a>
+                <a href="mailto:info@realitylipno.cz" class="aboutItem">
+                  <div class="aboutItem__icon">
+                    <img src="./images/icons/mail.svg" alt="" />
+                  </div>
+                  <div class="aboutItem__content">
+                    Napiště nám na <br />
+                    info@realitylipno.cz
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- about end
+  =========================================== -->
+      <!-- info start
+  =========================================== -->
+      <section class="info">
+        <div class="auto__container">
+          <div class="info__inner">
+            <div class="info__inner-title">
+              <div class="title-6">inspirujte se</div>
+              <h2><b>Reality Lipno </b> - Váš klíč k domovu na Lipně</h2>
+            </div>
+            <div class="info__inner-row">
+              <div class="info__inner-text">
+                <p>
+                  <b>
+                    Prozkoumejte možnosti ubytování v Chorvatsku, od útulných
+                    apartmánů až po luxusní vily. Najděte si ideální variantu
+                    ubytování podle svého vkusu a rozpočtu a užijte si
+                    nezapomenutelný pobyt v Chorvatsku.
+                  </b>
+                </p>
+              </div>
+              <div class="info__inner-text">
+                <p>
+                  Jako exkluzivní partner sítě Christie’s International Real
+                  Estate pro Českou republiku a Slovensko zprostředkováváme
+                  nákup a prodej rezidenčních nemovitostí také v zahraničí.
+                  <br /><br />
+                  Své služby poskytujeme našim klientům pod obchodními jmény
+                  Svoboda & Williams a Feelhome již od roku 2006.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- info end
+    =========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer class="footer">
+        <div class="auto__container">
+          <div class="footer__inner">
+            <div class="footer__inner-logo">
+              <img src="./images/footer-logo.png" alt="" />
+            </div>
+            <div class="footer__inner-row">
+              <div class="footer__inner-col">
+                <div class="title-5 sm">Kategorie nemovitostí</div>
+                <a href="#">Domy</a>
+                <a href="#">Byty a apartmány</a>
+                <a href="#">Pozemky</a>
+                <a href="#">Pronájmy</a>
+                <a href="#">Komerční</a>
+                <a href="#">Chaty a chalupy</a>
+              </div>
+              <div class="footer__inner-col">
+                <div class="title-5 sm">Lokality nemovitostí</div>
+                <a href="#">Celé Lipno</a>
+                <a href="#">Černá v Pošumaví</a>
+                <a href="#">Frymburk</a>
+                <a href="#">Horní Planá</a>
+                <a href="#">Lipno nad Vltavou</a>
+                <a href="#">Loučovice</a>
+                <a href="#">Nová Pec</a>
+                <a href="#">Přední Výtoň</a>
+                <a href="#">Vyšší Brod</a>
+              </div>
+              <div class="footer__inner-col">
+                <div class="footerItem">
+                  <a href="#">O Lipně</a>
+                  <a href="#">Počasí</a>
+                  <a href="#">Webkamery</a>
+                </div>
+                <div class="footerItem">
+                  <a href="#">Reklama a inzerce</a>
+                  <a href="contact.html">Kontaktujte nás</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="copy">
+          <div class="auto__container">
+            <div class="copy__inner">
+              <p class="sm">
+                Server provozuje Alcedo Media, s.r.o.© 2025. Všechna práva
+                vyhrazena
+              </p>
+              <div class="copy__inner-links">
+                <a href="#">Mapa stránek</a>
+                <hr />
+                <a href="#">Ochrana osobních údajů</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- footer end
+  =========================================== -->
+    </main>
+    <!-- js
+    =========================================== -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>

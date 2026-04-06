@@ -1,0 +1,271 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background-color: #12244710;
+  border-bottom: 1px solid #ffffff20;
+  transition: 0.3s ease;
+  box-shadow: 0px 1px 3px 0px rgba(5, 6, 5, 0.1);
+  &.light {
+    background-color: $white;
+    .header {
+      &__inner {
+        &-logo {
+          img {
+            &.light {
+              opacity: 0;
+            }
+            &.dark {
+              opacity: 1;
+            }
+          }
+        }
+      }
+    }
+    .nav {
+      &__inner {
+        &-link {
+          color: $main;
+          &::before {
+            border-color: $primary !important;
+          }
+        }
+      }
+    }
+    .button {
+      background-color: rgba(248, 227, 210, 1);
+      border-color: #f8e3d2;
+      color: $main;
+      &:hover {
+        background-color: $primary;
+        border-color: $primary;
+        color: $white;
+      }
+    }
+  }
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+    box-shadow: 0px 4px 4px 0px #05113220;
+    background-color: $main2;
+    .header {
+      &__inner {
+        &-logo {
+          img {
+            &.light {
+              opacity: 1;
+            }
+            &.dark {
+              opacity: 0;
+            }
+          }
+        }
+      }
+    }
+    .nav {
+      &__inner {
+        &-link {
+          color: $white;
+          &::before {
+            border-color: $white !important;
+          }
+        }
+      }
+    }
+  }
+  &.active {
+    background-color: $main2;
+    .header {
+      &__inner {
+        &-logo {
+          img {
+            &.light {
+              opacity: 1;
+            }
+            &.dark {
+              opacity: 0;
+            }
+          }
+        }
+      }
+    }
+    .nav {
+      &__inner {
+        &-link {
+          color: $white;
+          &::before {
+            border-color: $white !important;
+          }
+        }
+      }
+    }
+    .button {
+      background-color: rgba(248, 227, 210, 0.251);
+      border-color: #f8e3d262;
+      color: $white;
+      &:hover {
+        background-color: rgba(248, 227, 210, 1);
+        border-color: #f8e3d2;
+        color: $main;
+      }
+    }
+  }
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 240px;
+      position: relative;
+      img {
+        width: 100%;
+        transition: 0.3s ease;
+        &.dark {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          opacity: 0;
+        }
+      }
+    }
+  }
+}
+// 1180px
+@mixin header-xlg-xxlg {
+  .header {
+    &__inner {
+      &-logo {
+        width: 180px;
+      }
+    }
+  }
+}
+// 1024px
+@mixin header-lg-xlg {
+  .header {
+    &.light {
+      .burger {
+        &::before {
+          background-color: $main;
+        }
+        &::after {
+          background-color: $main;
+        }
+        span {
+          background-color: $main;
+        }
+      }
+    }
+    &.sticky {
+      .burger {
+        &::before {
+          background-color: $white;
+        }
+        &::after {
+          background-color: $white;
+        }
+        span {
+          background-color: $white;
+        }
+      }
+    }
+    &.active {
+      .burger {
+        &::before {
+          background-color: $white;
+        }
+        &::after {
+          background-color: $white;
+        }
+        span {
+          background-color: $white;
+        }
+      }
+    }
+    &.dark {
+      background-color: $main2;
+      .header {
+        &__inner {
+          &-logo {
+            img {
+              &.light {
+                opacity: 1;
+              }
+              &.dark {
+                opacity: 0;
+              }
+            }
+          }
+        }
+      }
+      .nav {
+        &__inner {
+          &-link {
+            color: $white;
+            &::before {
+              border-color: $white !important;
+            }
+          }
+        }
+      }
+      .button {
+        background-color: rgba(248, 227, 210, 0.251);
+        border-color: #f8e3d262;
+        color: $white;
+        &:hover {
+          background-color: rgba(248, 227, 210, 1);
+          border-color: #f8e3d2;
+          color: $main;
+        }
+      }
+      .burger {
+        &::before {
+          background-color: $white;
+        }
+        &::after {
+          background-color: $white;
+        }
+        span {
+          background-color: $white;
+        }
+      }
+    }
+    &__inner {
+      padding: 24px 0;
+      &-logo {
+        width: 160px;
+      }
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &__inner {
+      padding: 18px 0;
+      &-logo {
+        width: 120px;
+      }
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

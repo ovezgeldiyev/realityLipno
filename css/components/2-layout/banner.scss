@@ -1,0 +1,71 @@
+.banner {
+  background: #f7f7f7;
+  max-width: 1820px;
+  margin: 0 auto;
+  &__inner {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+  }
+  &Item {
+    position: relative;
+    width: 100%;
+    max-width: 970px;
+    &__image {
+      display: flex;
+      width: 100%;
+      position: relative;
+      padding-bottom: 28%;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+    &__text {
+      position: absolute;
+      top: 50%;
+      right: calc(100% + 20px);
+      transform: translateY(-50%) scale(-1);
+      font-family: $mainFont;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 100%;
+      color: #a0a0a0;
+      writing-mode: vertical-lr;
+      white-space: nowrap;
+    }
+  }
+}
+// 930px
+@mixin banner-md-lg {
+  .banner {
+    &__inner {
+      padding: 24px 6px;
+    }
+    &Item {
+      &__text {
+        right: calc(100% + 8px);
+        font-size: 14px;
+        line-height: 100%;
+      }
+    }
+  }
+}
+// 540px
+@mixin banner-xsm-sm {
+  .banner {
+    &__inner {
+        padding: 20px 0;
+    }
+    &Item {
+      &__text {
+        right: calc(100% + 3px);
+        font-size: 11px;
+      }
+    }
+  }
+}
